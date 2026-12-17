@@ -40,6 +40,11 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: eisora08/CloudRedirect
+          # Pin the ref: without it checkout asks the API for the default
+          # branch using this repo's GITHUB_TOKEN, which cannot see the
+          # CloudRedirect repo (404 there kills the run before compiling).
+          # CloudRedirect's default branch is master, not main.
+          ref: master
           path: cr-src
 
       - name: Set up Visual Studio
