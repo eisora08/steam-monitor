@@ -2,10 +2,10 @@
     "schema":  1,
     "latest":  {
                    "stable":  {
-                                  "sha256":  "ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5",
-                                  "steam_version":  1797451042,
+                                  "sha256":  "86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1",
+                                  "steam_version":  1797911173,
                                   "status":  "full",
-                                  "tested_at":  "2026-12-17T04:10:25Z"
+                                  "tested_at":  "2026-12-24T05:36:01Z"
                               }
                },
     "osl":  {
@@ -14,6 +14,18 @@
                 "protobuf":  true
             },
     "builds":  [
+                   {
+                       "sha256":  "86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1",
+                       "channel":  "stable",
+                       "steam_version":  1797911173,
+                       "status":  "full",
+                       "tested_at":  "2026-12-24T05:36:01Z",
+                       "osl":  {
+                                   "pattern":  true,
+                                   "ipc":  true,
+                                   "protobuf":  true
+                               }
+                   },
                    {
                        "sha256":  "ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5",
                        "channel":  "stable",
@@ -99,5 +111,5 @@
                                }
                    }
                ],
-    "updated_at":  "2026-12-17T04:10:25Z"
+    "updated_at":  "2026-12-24T05:36:01Z"
 }
